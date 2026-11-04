@@ -11,3 +11,12 @@ captures/
 *.aab
 *.jks
 keystore.properties
+
+# Secrets, local config, build output, archives and source material — never pushed
+*.keystore
+.env
+.env.*
+.kotlin/
+*.zip
+**/reference/
+.playwright-mcp/

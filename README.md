@@ -1,5 +1,7 @@
 # 道德经 · Dao De Jing (Android)
 
+[![Get it on Google Play](https://img.shields.io/badge/Google_Play-Get_it_now-414141?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.tertiaryinfotech.daodejingapp)
+
 A native **Android** reading app for Laozi's **《道德经》(Tao Te Ching)** — the original
 classical-Chinese text with plain-language explanations and **offline Mandarin text-to-speech**.
 
